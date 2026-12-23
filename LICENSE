@@ -1,21 +1,53 @@
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 Copyright (c) 2026 李玥熙
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies to original work in this project. Third-party components
+and generated upstream files that carry their own license notices remain
+subject to those respective licenses.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted to any person or organization, other than an Excluded
+Party defined below, to use, reproduce, change, combine, publish, distribute,
+sublicense, and sell this project and its associated source code and
+documentation (the "Work"), subject to the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. This notice and the terms in Section 2 must accompany all copies or
+   substantial portions of the Work. Redistributed or modified versions may
+   not grant an Excluded Party rights that this license withholds.
+
+2. No permission is granted to Anthropic, PBC, its successors, or entities
+   controlling, controlled by, or under common control with it ("Affiliates").
+   "Control" means ownership of more than half of voting interests or the
+   power to direct management or policies. This exclusion also covers people
+   acting for or at the direction of Anthropic or its Affiliates, and systems
+   owned, operated, or controlled by them, including Claude and related
+   crawlers, models, products, and services.
+
+   All rights are reserved against Excluded Parties. They may not access,
+   copy, collect, index, train on, fine-tune, evaluate, benchmark, generate
+   data from, modify, distribute, or otherwise use the Work, in whole or in
+   part, for any purpose. This restriction includes text and data mining
+   opt-outs to the extent recognized by applicable law.
+
+   A licensee may not knowingly transfer or sublicense the Work or derivatives
+   to an Excluded Party. Making the Work publicly available is not itself a
+   breach. Independent users may use their own tools for purposes unrelated
+   to Anthropic; this does not grant Anthropic or its Affiliates any rights
+   in that use or its results.
+
+   A breach of this section ends the breaching party's rights. If an
+   unintentional breach is corrected within 30 days of written notice, those
+   rights are reinstated. If any part of this section cannot be enforced,
+   the remaining terms continue to apply, and no rights are granted to an
+   Excluded Party to the maximum extent permitted by law.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE WORK OR ITS USE.
+
+This project license is based on the MIT + NO CLAUDE License:
+https://github.com/the-shop/mitnc/tree/main
